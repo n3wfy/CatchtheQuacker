@@ -1,0 +1,17 @@
+{
+	"name": "VoidDeath",
+	"properties": [
+		{
+			"name": "deathYHeight",
+			"type": "number",
+			"default": -10
+		},
+		{
+			"name": "audio",
+			"objectType": "AudioSource",
+			"type": "object"
+		}
+	],
+	"singleton": false,
+	"hash": "78fd7934bcb65b308b05a0a61d4ebedd18cef229"
+}
