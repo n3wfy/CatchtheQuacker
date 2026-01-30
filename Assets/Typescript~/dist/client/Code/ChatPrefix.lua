@@ -1,4 +1,4 @@
--- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.6.0
+-- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.7.0
 local _SingletonRegistry = require("AirshipPackages/@Easy/Core/Shared/Singletons/Singletons")
 local SingletonRegistry = _SingletonRegistry.SingletonRegistry
 local Airship = require("AirshipPackages/@Easy/Core/Shared/Airship").Airship
@@ -13,6 +13,8 @@ do
 		end,
 	})
 	ChatCustomization.__index = ChatCustomization
+	ChatCustomization["@AirshipObject"] = "AirshipBehaviour"
+	ChatCustomization["@AirshipTypes"] = { "Code/ChatPrefix@ChatCustomization", "AirshipPackages/@Easy/Core/Shared/Types/Compiler/AirshipSingleton.d@AirshipSingleton" }
 	function ChatCustomization:constructor()
 		self.chatPrefixes = {
 			dodoClan = {

@@ -1,4 +1,4 @@
--- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.6.0
+-- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.7.0
 --▼ AirshipBehaviour Component 'Code/GreenWallVFX@GreenWallVFX' (73c6cb82624b8aea9c1df345daa5d3c7f6f7ad89) ▼
 local GreenWallVFX
 do
@@ -8,6 +8,8 @@ do
 		end,
 	})
 	GreenWallVFX.__index = GreenWallVFX
+	GreenWallVFX["@AirshipObject"] = "AirshipBehaviour"
+	GreenWallVFX["@AirshipTypes"] = { "Code/GreenWallVFX@GreenWallVFX" }
 	function GreenWallVFX:constructor()
 	end
 	function GreenWallVFX:Start()

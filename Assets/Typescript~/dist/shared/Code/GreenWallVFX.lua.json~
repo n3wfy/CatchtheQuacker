@@ -1,4 +1,21 @@
 {
+	"behaviour": {
+		"name": "GreenWallVFX",
+		"properties": [
+			{
+				"name": "vfxTemplate",
+				"objectType": "GameObject",
+				"type": "object"
+			},
+			{
+				"name": "audio",
+				"objectType": "AudioSource",
+				"type": "object"
+			}
+		],
+		"singleton": false,
+		"hash": "73c6cb82624b8aea9c1df345daa5d3c7f6f7ad89"
+	},
 	"name": "GreenWallVFX",
 	"properties": [
 		{

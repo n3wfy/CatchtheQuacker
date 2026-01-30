@@ -1,0 +1,46 @@
+{
+	"behaviour": {
+		"name": "AnimPlayer",
+		"properties": [
+			{
+				"name": "animation",
+				"objectType": "Animation",
+				"type": "object"
+			},
+			{
+				"name": "audio",
+				"objectType": "AudioSource",
+				"type": "object"
+			},
+			{
+				"name": "character",
+				"type": "AirshipBehaviour",
+				"objectType": "Character",
+				"fileRef": "AirshipPackages/@Easy/Core/Shared/Character/Character.ts"
+			}
+		],
+		"singleton": false,
+		"hash": "89ea6ee61418205a022d2a6cfac3d642b0bc10bf"
+	},
+	"name": "AnimPlayer",
+	"properties": [
+		{
+			"name": "animation",
+			"objectType": "Animation",
+			"type": "object"
+		},
+		{
+			"name": "audio",
+			"objectType": "AudioSource",
+			"type": "object"
+		},
+		{
+			"name": "character",
+			"type": "AirshipBehaviour",
+			"objectType": "Character",
+			"fileRef": "AirshipPackages/@Easy/Core/Shared/Character/Character.ts"
+		}
+	],
+	"singleton": false,
+	"hash": "89ea6ee61418205a022d2a6cfac3d642b0bc10bf"
+}

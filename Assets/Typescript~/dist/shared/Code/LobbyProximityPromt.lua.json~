@@ -1,0 +1,26 @@
+{
+	"behaviour": {
+		"name": "PromptExample",
+		"properties": [
+			{
+				"name": "prompt",
+				"type": "AirshipBehaviour",
+				"objectType": "ProximityPrompt",
+				"fileRef": "AirshipPackages/@Easy/Core/Shared/Input/ProximityPrompts/ProximityPrompt.ts"
+			}
+		],
+		"singleton": false,
+		"hash": "65029479bb38fc3ab669cdfd408e72203606e459"
+	},
+	"name": "PromptExample",
+	"properties": [
+		{
+			"name": "prompt",
+			"type": "AirshipBehaviour",
+			"objectType": "ProximityPrompt",
+			"fileRef": "AirshipPackages/@Easy/Core/Shared/Input/ProximityPrompts/ProximityPrompt.ts"
+		}
+	],
+	"singleton": false,
+	"hash": "65029479bb38fc3ab669cdfd408e72203606e459"
+}

@@ -1,4 +1,4 @@
--- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.6.0
+-- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.7.0
 local Airship = require("AirshipPackages/@Easy/Core/Shared/Airship").Airship
 local Game = require("AirshipPackages/@Easy/Core/Shared/Game").Game
 local Bin = require("AirshipPackages/@Easy/Core/Shared/Util/Bin").Bin
@@ -12,6 +12,8 @@ do
 		end,
 	})
 	VoidDeath.__index = VoidDeath
+	VoidDeath["@AirshipObject"] = "AirshipBehaviour"
+	VoidDeath["@AirshipTypes"] = { "Code/VoidDeath@VoidDeath" }
 	function VoidDeath:constructor()
 		self.deathYHeight = -10
 		self.bin = Bin.new()

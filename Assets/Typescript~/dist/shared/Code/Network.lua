@@ -1,4 +1,4 @@
--- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.6.0
+-- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.7.0
 local NetworkSignal = require("AirshipPackages/@Easy/Core/Shared/Network/NetworkSignal").NetworkSignal
 --[[
 	

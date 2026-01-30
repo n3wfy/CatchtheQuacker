@@ -1,4 +1,4 @@
--- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.6.0
+-- Compiled with the Airship Typescript Compiler (flamework: built-in) v3.7.0
 local Airship = require("AirshipPackages/@Easy/Core/Shared/Airship").Airship
 local Game = require("AirshipPackages/@Easy/Core/Shared/Game").Game
 local Bin = require("AirshipPackages/@Easy/Core/Shared/Util/Bin").Bin
@@ -12,6 +12,8 @@ do
 		end,
 	})
 	VoidJump.__index = VoidJump
+	VoidJump["@AirshipObject"] = "AirshipBehaviour"
+	VoidJump["@AirshipTypes"] = { "Code/VoidJump@VoidJump" }
 	function VoidJump:constructor()
 		self.jumpYHeight = -10
 		self.bounce = 10
