@@ -21,9 +21,9 @@ MonoBehaviour:
   - {fileID: 102900000, guid: da92aa265db25334fa04d487b3d41459, type: 3}
   packages:
   - id: '@Easy/Core'
-    assetVersion: 409
-    codeVersion: 1056
-    publishVersionNumber: 790
+    assetVersion: 412
+    codeVersion: 1065
+    publishVersionNumber: 799
     game: 0
     localSource: 0
     disabled: 0

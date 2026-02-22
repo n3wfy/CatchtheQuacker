@@ -12141,7 +12141,7 @@ MonoBehaviour:
         tags: []
       decorators: []
       nullable: 0
-      serializedValue: 125
+      serializedValue: 50
       serializedObject: {fileID: 0}
       modified: 1
     - name: jumpYHeight
