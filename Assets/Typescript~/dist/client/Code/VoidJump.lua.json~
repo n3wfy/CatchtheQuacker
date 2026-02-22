@@ -1,0 +1,44 @@
+{
+	"behaviour": {
+		"name": "VoidJump",
+		"properties": [
+			{
+				"name": "jumpYHeight",
+				"type": "number",
+				"default": -10
+			},
+			{
+				"name": "bounce",
+				"type": "number",
+				"default": 10
+			},
+			{
+				"name": "audio",
+				"objectType": "AudioSource",
+				"type": "object"
+			}
+		],
+		"singleton": false,
+		"hash": "0395e1d242b648c134f3ec1fffa9f06fb8abf744"
+	},
+	"name": "VoidJump",
+	"properties": [
+		{
+			"name": "jumpYHeight",
+			"type": "number",
+			"default": -10
+		},
+		{
+			"name": "bounce",
+			"type": "number",
+			"default": 10
+		},
+		{
+			"name": "audio",
+			"objectType": "AudioSource",
+			"type": "object"
+		}
+	],
+	"singleton": false,
+	"hash": "0395e1d242b648c134f3ec1fffa9f06fb8abf744"
+}

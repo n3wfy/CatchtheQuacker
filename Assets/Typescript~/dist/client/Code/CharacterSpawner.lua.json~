@@ -1,0 +1,12 @@
+{
+	"behaviour": {
+		"name": "CharacterSpawner",
+		"properties": [],
+		"singleton": false,
+		"hash": "d49c6ec161460937a8603a744206720c0469f6a1"
+	},
+	"name": "CharacterSpawner",
+	"properties": [],
+	"singleton": false,
+	"hash": "d49c6ec161460937a8603a744206720c0469f6a1"
+}
